@@ -1,0 +1,11 @@
+{
+  "name": "nophish",
+  "version": "1.0.0",
+  "description": "Run phishing simulations and security awareness training for your company: launch campaigns, read results and your security score, and check suspicious emails.",
+  "mcpServers": {
+    "nophish": {
+      "httpUrl": "https://app.nophi.sh/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

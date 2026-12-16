@@ -38,6 +38,12 @@ email; see [plugins/nophish](plugins/nophish)):
 /plugin install nophish@nophish
 ```
 
+**Gemini CLI** (extension with the server and usage notes):
+
+```sh
+gemini extensions install https://github.com/nophi-sh/nophish-mcp
+```
+
 **Codex CLI**
 
 ```sh
