@@ -97,13 +97,13 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 ## Safety
 
 - Simulation e-mails only go to addresses on your organization's verified domains.
-- A campaign is always a draft first; launching it needs an explicit confirmation.
+- A campaign is always created as a draft; sending it is a separate tool (`launch_campaign`), annotated as destructive so the client can ask for confirmation.
 - No tool returns a password, token, tracking link or signed URL.
 - Access tokens last one hour; refresh tokens rotate and can be revoked from the nophi.sh console.
 
 ## About nophi.sh
 
-- €1 per person per month excl. VAT, minimum 10 people, billed monthly, no commitment.
+- $1 / £1 / €1 per person per month, minimum 10 people, billed monthly, no commitment.
 - 14-day free trial, no card needed: [start here](https://nophi.sh/en/?utm_source=github&utm_medium=readme).
 - Data hosted in France.
 - Also available: a REST API with API keys, Microsoft 365 / Entra ID sync and CSV import.

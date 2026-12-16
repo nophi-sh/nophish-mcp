@@ -40,19 +40,25 @@ Then run `/mcp` and sign in to nophi.sh when Claude first calls an account tool.
 - The public tools (email header analysis, domain checks, product facts) work without an account.
 - The account tools need a nophi.sh account. Plans cost $1 / £1 / €1 per person per month, minimum 10 people, with a
   14-day free trial and no card. Sign up at [app.nophi.sh/register](https://app.nophi.sh/register?source=claude-plugin).
-- On first use, you choose the nophi.sh organisation and the access level: "Read" or "Read and act". Only owners and
-  admins of the organisation can connect. You can revoke the access at any time in Settings › API access.
+
+## What the tools can do
+
+On first use, an owner or admin of the nophi.sh organisation signs in and chooses the access level: "Read" or
+"Read and act". The access can be revoked at any time in Settings › API access.
+
+| Tools | What they do | What stops them |
+|---|---|---|
+| Public tools: `analyze_email_headers`, `check_email_domain_security`, product facts and catalogue | Read only. Header analysis works on the text you paste and doesn't store it; the domain check reads public DNS records. | No account needed. |
+| Account reads: `get_account`, `get_security_score`, `list_collaborators`, `list_departments`, `list_account_templates`, `list_landing_pages`, `list_campaigns`, `get_campaign_results`, `list_account_courses`, `list_reported_emails` | Read the organisation's data. | Sign-in by an owner or admin, "Read" access. |
+| Account changes that send nothing: `add_collaborators`, `create_email_template`, `update_email_template`, `create_landing_page`, `update_landing_page`, `create_campaign_draft` | Add people (only on the organisation's verified email domains), create or edit the organisation's own templates and pages, create a draft campaign. The two update tools overwrite the previous content and are annotated as destructive. | "Read and act" access. |
+| Tools that send emails: `launch_campaign`, `assign_course` | Send simulated phishing emails or course enrollment emails to the organisation's own collaborators. Sent emails cannot be recalled. | "Read and act" access, annotated as destructive so Claude can ask for your confirmation, recipients limited to the organisation's verified domains, an owner or admin with a confirmed email address. The `phishing-simulation` skill asks before launching. |
+
+None of the tools deletes data, takes a payment, changes who has access, or publishes anything publicly.
 
 ## What it sends and where
 
 The plugin runs nothing on your computer. It contains instructions (skills) and the address of the nophi.sh MCP
-server. When Claude calls a nophi.sh tool, the request goes to `app.nophi.sh`, operated by NXT Initiative SAS, with
-data hosted in France. Account tools read or change data in your nophi.sh organisation, as you ask. Header analysis
-works on the text you paste and doesn't store it. The domain check reads public DNS records.
-
-Sending a campaign (`launch_campaign`) and assigning a course (`assign_course`) send real emails to your colleagues.
-Both tools are annotated as destructive, so Claude can ask for your confirmation, and the `phishing-simulation` skill
-asks before launching.
+server. When Claude calls a nophi.sh tool, the request goes to `app.nophi.sh`, operated by NXT Initiative SAS.
 
 ## Privacy and support
 
