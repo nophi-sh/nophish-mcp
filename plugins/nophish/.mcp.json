@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nophish": {
+      "type": "http",
+      "url": "https://app.nophi.sh/mcp"
+    }
+  }
+}

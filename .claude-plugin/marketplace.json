@@ -1,0 +1,15 @@
+{
+  "name": "nophish",
+  "description": "nophi.sh plugins for Claude: phishing simulations and security awareness training.",
+  "owner": {
+    "name": "nophi.sh",
+    "email": "contact@nophi.sh"
+  },
+  "plugins": [
+    {
+      "name": "nophish",
+      "source": "./plugins/nophish",
+      "description": "Phishing simulations and security awareness training from Claude, with the nophi.sh hosted MCP server."
+    }
+  ]
+}

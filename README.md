@@ -30,6 +30,14 @@ nothing to install or run.
 claude mcp add --transport http nophish https://app.nophi.sh/mcp
 ```
 
+**Claude plugin** (the connector plus three skills: run a phishing simulation, report results, check a suspicious
+email; see [plugins/nophish](plugins/nophish)):
+
+```sh
+/plugin marketplace add nophi-sh/nophish-mcp
+/plugin install nophish@nophish
+```
+
 **Codex CLI**
 
 ```sh
