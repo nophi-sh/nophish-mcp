@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nophish",
+  "version": "1.0.0",
+  "description": "Phishing simulations and security awareness training for SMBs, from your AI assistant (OAuth). Check your security score, read campaign results, prepare and launch a simulation, assign training, and check email domains and headers.",
+  "author": {
+    "name": "nophi.sh",
+    "email": "contact@nophi.sh",
+    "url": "https://nophi.sh/en/"
+  },
+  "homepage": "https://nophi.sh/en/ai-agents",
+  "repository": "https://github.com/nophi-sh/nophish-mcp",
+  "license": "MIT",
+  "keywords": [
+    "phishing",
+    "phishing simulation",
+    "security awareness",
+    "security awareness training",
+    "email security",
+    "dmarc",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "nophish": { "trust": "untrusted" }
+      }
+    }
+  }
+}
