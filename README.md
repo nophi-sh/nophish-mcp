@@ -111,7 +111,6 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 
 - $1 / £1 / €1 per person per month, minimum 10 people, billed monthly, no commitment.
 - 14-day free trial, no card needed: [start here](https://nophi.sh/en/?utm_source=github&utm_medium=readme).
-- Data hosted in France.
 - Also available: a REST API with API keys, Microsoft 365 / Entra ID sync and CSV import.
 
 More: [AI agents and MCP](https://nophi.sh/en/ai-agents?utm_source=github&utm_medium=readme) ·
