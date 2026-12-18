@@ -79,9 +79,9 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 | Tool | What it does | Access |
 |---|---|---|
 | `get_account` | The organization you are connected to | Read |
-| `get_security_score` | Security grade and score, risk by department and by person | Read |
+| `get_security_score` | Security grade (A to E), score out of 100 and number of people per risk level | Read |
 | `list_departments` | Departments of the organization | Read |
-| `list_collaborators` | People of the organization | Read |
+| `list_collaborators` | People of the organization, with what they received, clicked and reported | Read |
 | `add_collaborators` | Adds people | Read and act |
 | `list_account_templates` | Simulation templates available to the organization | Read |
 | `create_campaign_draft` | Creates a draft campaign; nothing is sent | Read and act |
@@ -91,6 +91,14 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 | `list_account_courses` | Courses and assignments | Read |
 | `assign_course` | Assigns a course; people receive an enrollment e-mail | Read and act |
 | `list_reported_emails` | E-mails reported by employees, with nophi.sh's verdict | Read |
+| `create_email_template`, `update_email_template` | Your own simulation e-mails, with the clues shown after a click | Read and act |
+| `list_landing_pages`, `create_landing_page`, `update_landing_page` | Pages shown after a click | Read / Read and act |
+| `get_automation`, `preview_automation`, `update_automation` | Automatic campaigns: settings and how many people the next run reaches; once switched on, it sends simulation e-mails on its own | Read / Read and act |
+| `get_course`, `create_course`, `update_course`, `add_course_lesson`, `update_course_lesson`, `delete_course_lesson`, `add_quiz_question`, `update_quiz_question`, `delete_quiz_question`, `reorder_course` | Your own training courses; the delete tools remove one lesson or quiz question of your own courses | Read / Read and act |
+| `list_course_assignments`, `get_assignment_progress` | Who finished a course, who is overdue | Read |
+| `remind_course_assignment`, `remind_overdue_assignments` | Sends training reminder e-mails | Read and act |
+| `list_course_triggers`, `create_course_trigger`, `update_course_trigger`, `delete_course_trigger` | Rules that assign a course after a mistake in a simulation | Read / Read and act |
+| `update_collaborator`, `set_collaborators_excluded` | Edits a person, or excludes people from simulations and training | Read and act |
 
 ## Public tools (no sign-in)
 
@@ -102,6 +110,8 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 
 ## Safety
 
+- The people tested are told. Simulations go to an organization's own employees. The organization is the data controller for their data and tells them beforehand that phishing exercises take place (the first step of `get_getting_started`). Anyone who clicks sees at once a page saying it was a simulation, with the clues they missed.
+- No tool scores or ranks a named person. Risk comes as totals: the company's grade, the number of people per risk level, results per department. Per person, the tools return what happened: received, clicked, reported, course progress.
 - Simulation e-mails only go to addresses on your organization's verified domains.
 - A campaign is always created as a draft; sending it is a separate tool (`launch_campaign`), annotated as destructive so the client can ask for confirmation.
 - No tool returns a password, token, tracking link or signed URL.

@@ -1,7 +1,7 @@
 {
   "name": "nophish",
   "displayName": "nophi.sh",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run phishing simulations and security awareness training for your company from Claude: plan and launch campaigns, report results to management, and check whether a received email is phishing.",
   "author": {
     "name": "nophi.sh",
