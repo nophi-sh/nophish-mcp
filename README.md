@@ -110,7 +110,7 @@ The first account tool call opens the nophi.sh sign-in page. You pick one organi
 
 ## Safety
 
-- The people tested are told. Simulations go to an organization's own employees. The organization is the data controller for their data and tells them beforehand that phishing exercises take place (the first step of `get_getting_started`). Anyone who clicks sees at once a page saying it was a simulation, with the clues they missed.
+- The people tested are told. Simulations go to an organization's own employees. The organization is the data controller for their data and tells them beforehand that phishing exercises take place (a step of `get_getting_started`, before the first campaign). Anyone who clicks sees at once a page saying it was a simulation, with the clues they missed.
 - No tool scores or ranks a named person. Risk comes as totals: the company's grade, the number of people per risk level, results per department. Per person, the tools return what happened: received, clicked, reported, course progress.
 - Simulation e-mails only go to addresses on your organization's verified domains.
 - A campaign is always created as a draft; sending it is a separate tool (`launch_campaign`), annotated as destructive so the client can ask for confirmation.

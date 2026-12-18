@@ -58,7 +58,7 @@ None of the tools deletes people, campaigns or results, takes a payment, changes
 
 ## The people tested
 
-Simulations go to an organisation's own employees. The organisation is the data controller for their data and tells them beforehand that phishing exercises take place (the first step of `get_getting_started`). Anyone who clicks sees at once a page saying it was a simulation, with the clues they missed.
+Simulations go to an organisation's own employees. The organisation is the data controller for their data and tells them beforehand that phishing exercises take place (a step of `get_getting_started`, before the first campaign). Anyone who clicks sees at once a page saying it was a simulation, with the clues they missed.
 
 ## What it sends and where
 
